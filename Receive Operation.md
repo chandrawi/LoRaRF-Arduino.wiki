@@ -15,3 +15,15 @@ while (LoRa.available() > 1){
 }
 uint8_t counter = LoRa.read();        // read single byte
 ```
+
+## Structured Receive Data
+
+## Receive with Timeout
+
+## Receive Continuous Mode
+
+## Listen Mode
+
+## Using Interrupt
+
+## Receive Callback
