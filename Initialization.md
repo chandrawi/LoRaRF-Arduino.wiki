@@ -1,4 +1,3 @@
-
 ## Initialization
 
 To work with the library, first you must include `SX126x` header or `SX127x` header depending LoRa module you use. For LLCC68 include SX126x header. Then initialize class in the header by creating an object. In this documentation `LoRa` object will be used.
@@ -20,7 +19,7 @@ Before calling any configuration methods, doing transmit or receive operation yo
 ```C++
 LoRa.begin()
 
-# configuration, transmit or receive operation code goes here
+// configuration, transmit or receive operation code goes here
 ```
 
 ### End Library
